@@ -7,6 +7,7 @@ Lab work for IBM's **Applied Data Science Capstone** on Coursera. The project us
 | Step | Notebook | What it covers | Main tools |
 | --- | --- | --- | --- |
 | 1 | [Data collection API](notebooks/01_data_collection_api.ipynb) | SpaceX launch data requested as JSON, filtered to Falcon 9, missing payloads filled with the mean | requests, pandas |
+| 2 | [Web scraping](notebooks/02_web_scraping.ipynb) | Falcon 9 and Falcon Heavy launch tables scraped from a June 2021 Wikipedia snapshot into 121 rows | requests, BeautifulSoup, pandas |
 | 3 | [Data wrangling](notebooks/03_data_wrangling.ipynb) | Missing values, launch and orbit counts, landing outcome labels | pandas, NumPy |
 | 4 | [EDA with SQL](notebooks/04_eda_sql.ipynb) | Ten queries on sites, payloads, boosters and landing outcomes | SQLite, ipython-sql |
 | 5 | [EDA with visualization](notebooks/05_eda_visualization.ipynb) | Charts by flight number, payload, site, orbit and year; feature preparation | pandas, seaborn, Matplotlib |
@@ -33,10 +34,10 @@ Open the address shown in the terminal, usually `http://127.0.0.1:8050`.
 
 You can read the notebooks, with their saved results, directly on GitHub. The exception is the interactive maps in step 6, which GitHub does not display. [Open that notebook in nbviewer](https://nbviewer.org/github/FredNizeye/DataScienceCapstone/blob/main/notebooks/06_launch_site_map_folium.ipynb) to see them.
 
-- **Steps 1, 3 and 4** run in Jupyter with Python 3.
+- **Steps 1 to 4** run in Jupyter with Python 3.
 - **Steps 5, 6 and 7** were run in JupyterLite. They load packages with `piplite` and data with `js.fetch`, so those cells need changing to run in standard Jupyter.
 
-The notebooks download their datasets from IBM Skills Network, so they need an internet connection.
+The notebooks download their data from IBM Skills Network and Wikipedia, so they need an internet connection.
 
 ## Credits
 
