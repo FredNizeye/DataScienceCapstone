@@ -6,6 +6,7 @@ Lab work for IBM's **Applied Data Science Capstone** on Coursera. The project us
 
 | Step | Notebook | What it covers | Main tools |
 | --- | --- | --- | --- |
+| 1 | [Data collection API](notebooks/01_data_collection_api.ipynb) | SpaceX launch data requested as JSON, filtered to Falcon 9, missing payloads filled with the mean | requests, pandas |
 | 3 | [Data wrangling](notebooks/03_data_wrangling.ipynb) | Missing values, launch and orbit counts, landing outcome labels | pandas, NumPy |
 | 4 | [EDA with SQL](notebooks/04_eda_sql.ipynb) | Ten queries on sites, payloads, boosters and landing outcomes | SQLite, ipython-sql |
 | 5 | [EDA with visualization](notebooks/05_eda_visualization.ipynb) | Charts by flight number, payload, site, orbit and year; feature preparation | pandas, seaborn, Matplotlib |
@@ -13,11 +14,25 @@ Lab work for IBM's **Applied Data Science Capstone** on Coursera. The project us
 
 Step numbers follow the order of the course labs.
 
+## Dashboard
+
+[`dashboard/spacex_dash_app.py`](dashboard/spacex_dash_app.py) is a Plotly Dash app with a launch site dropdown, a payload range slider, a success pie chart and a payload scatter plot.
+
+To run it, put the course file `spacex_launch_dash.csv` in the `dashboard` folder, then:
+
+```bash
+pip install dash pandas
+cd dashboard
+python spacex_dash_app.py
+```
+
+Open the address shown in the terminal, usually `http://127.0.0.1:8050`.
+
 ## Running the notebooks
 
 You can read every notebook, with its saved results, directly on GitHub.
 
-- **Steps 3 and 4** run in Jupyter with Python 3.
+- **Steps 1, 3 and 4** run in Jupyter with Python 3.
 - **Steps 5 and 7** were run in JupyterLite. They load packages with `piplite` and data with `js.fetch`, so those cells need changing to run in standard Jupyter.
 
 The notebooks download their datasets from IBM Skills Network, so they need an internet connection.
